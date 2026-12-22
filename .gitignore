@@ -1,0 +1,36 @@
+# Local archives and generated files
+/Preview/
+build/
+DerivedData/
+*.app/
+*.dSYM/
+*.dmg
+*.zip
+*.pkg
+*.o
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+*.a
+*.log
+*.xcuserstate
+xcuserdata/
+.DS_Store
+._*
+
+# Local settings, signing material and recordings
+.env
+.env.*
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+*.wav
+*.aiff
+*.caf
+*.flac
+*.m4a
+*.mp3
+*.aac

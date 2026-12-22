@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.stereolab.m4.desktop</string>
+<key>CFBundleName</key><string>StereoLab</string>
+<key>CFBundleDisplayName</key><string>声场 StereoLab</string>
+<key>CFBundleExecutable</key><string>StereoLab</string>
+<key>CFBundleIconFile</key><string>StereoLab</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>5</string>
+<key>CFBundleShortVersionString</key><string>0.1.4</string>
+<key>LSMinimumSystemVersion</key><string>14.2</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSAudioCaptureUsageDescription</key><string>仅在启用系统声音时实时处理其他应用的音频。不保存录音，不上传。</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>读取已连接的 MOMENTUM 4 耳机状态，并在你操作时调整降噪、均衡和多点连接。</string>
+<key>NSBluetoothPeripheralUsageDescription</key><string>与已配对的 MOMENTUM 4 耳机通信。</string>
+<key>NSHumanReadableCopyright</key><string>StereoLab · 非官方。耳机控制基于 M4 Companion © 2026 Zhengyang Liu (MIT)。</string>
+</dict></plist>
