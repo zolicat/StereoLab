@@ -1,8 +1,18 @@
 # 声场 StereoLab
 
-在 Mac 上为正在播放的音乐调整音色、声道和空间感。保留你习惯的播放器，打开声场，选一个预设，用「旁通」对比同一段音乐。
+在 Mac 或 Android 上调整音乐的音色和声道。两个平台的音频处理方式不同，请选择对应版本。
 
-[下载 macOS 版](https://github.com/zolicat/StereoLab/releases/latest) · [使用说明](Source/README.md) · [构建与测试](#构建与测试)
+## Android 0.2.0
+
+[下载 Android APK](https://github.com/zolicat/StereoLab/releases/download/android-v0.2.0/StereoLab-Android-0.2.0.apk) · [使用与构建](android/README.md) · [实测范围](android/TESTS.md)
+
+支持 Android 8.0 及以上。本地播放支持八段均衡、声道、混响和双耳节拍。想给其他播放器调音时，先开启「外部音效 → 播放器会话」，然后打开播放器。若一直等待，可手动尝试「全局兼容」。支持的效果取决于设备和播放器。外部模式不录制声音。已用独立播放器验证，网易云音乐尚未实测。
+
+## macOS 0.1.4
+
+在 Mac 上选一个预设，用「旁通」对比同一段音乐。
+
+[下载 macOS 版](https://github.com/zolicat/StereoLab/releases/tag/v0.1.4) · [使用说明](Source/README.md) · [构建与测试](#构建与测试)
 
 **Apple Silicon · macOS 14.2 或更高版本 · 简体中文界面**
 

@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="studio.reference.player">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+  <application android:label="Reference player">
+    <activity android:name=".Player" android:exported="true" android:launchMode="singleTask"/>
+  </application>
+</manifest>
